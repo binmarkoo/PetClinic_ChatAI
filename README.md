@@ -1,16 +1,76 @@
-# petclinic_app
+<div align="center">
 
-A new Flutter project.
+# 🐾 Petclinic App 🏥
 
-## Getting Started
+### *Tierarzt-Management, aber in cool* 🐶🐱
 
-This project is a starting point for a Flutter application.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Material 3](https://img.shields.io/badge/Material_3-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
 
-A few resources to get you started if this is your first Flutter project:
+*Eine Cross-Platform App für die Tierarztpraxis — für Besitzer UND Admins.* 📱
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+</div>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🩺 Worum geht's?
+
+Eine Flutter-App zum Verwalten einer Tierarztpraxis. Zwei Welten in einer App: **Tierbesitzer** kümmern sich um ihre Lieblinge und Termine, **Admins** behalten die ganze Praxis im Griff. 🐕🐈
+
+## ✨ Features
+
+### 🐶 Für Tierbesitzer
+- 🔐 Login & Profil
+- 🐾 Haustiere verwalten
+- 📅 Termine buchen & ansehen (mit Kalender!)
+- 💬 Support & Kontakt
+
+### 👨‍⚕️ Für Admins
+- 📊 Eigenes Dashboard
+- 🐕 Tiere, Besitzer, Tierärzte & User managen
+- 📋 Termine & Behandlungsprotokolle
+
+## 🛠️ Tech Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart_≥3.0-0175C2?style=flat&logo=dart&logoColor=white)
+![Provider](https://img.shields.io/badge/Provider-State_Mgmt-blue?style=flat)
+
+- 🔄 **Provider** fürs State Management
+- 📅 **table_calendar** für die Termine
+- 🌍 **intl** für Datum & Lokalisierung
+- 🎨 **Material 3** mit custom Theme
+
+## 🚀 Los geht's
+
+```bash
+# 1️⃣ Clonen
+git clone https://github.com/binmarkoo/PetClinic_ChatAI.git
+cd PetClinic_ChatAI
+
+# 2️⃣ Packages holen 📦
+flutter pub get
+
+# 3️⃣ Ab die Post 🚀
+flutter run
+```
+
+Bestimmte Plattform? Kein Problem: 🎯
+```bash
+flutter run -d chrome    # 🌐 Web
+flutter run -d macos     # 🍎 macOS
+flutter run -d windows   # 🪟 Windows
+```
+
+## 🗂️ Projektstruktur
+
+```
+lib/
+├── 🚪 main.dart          # Einstieg & Routing
+├── 📦 models/            # App State & Modelle
+├── 📱 screens/
+│   ├── 🐶 user/          # Besitzer-Screens
+│   └── 👨‍⚕️ admin/         # Admin-Screens
+├── 🎨 theme/             # App Theme
+└── 🧩 widgets/           # Shared Widgets & Navigation
